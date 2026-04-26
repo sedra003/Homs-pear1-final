@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>الوجبات - لؤلؤة حمص</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/myFunctions.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>قائمة الوجبات الشهية</h1>
+    </header>
+
+    <nav>
+        <a href="home.html">الرئيسية</a>
+        <a href="AboutUs.html">من نحن</a>
+        <a href="Meals.html" class="active">الوجبات</a>
+    </nav>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>اختيار</th>
+                    <th>التفاصيل</th>
+                    <th>السعر (ل.س)</th>
+                    <th>الوجبة</th>
+                    <th>الرمز</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td><button onclick="toggleDetails('d1')">عرض</button></td>
+                    <td>110000</td>
+                    <td>سمك بوري مشوي</td>
+                    <td>SF-001</td>
+                </tr>
+                <tr id="d1" style="display: none;">
+                    <td colspan="5">
+                        <div class="details">
+                            <p><b>التفاصيل:</b> سمك بوري طازج مشوي على الفحم مع تتبيلة الثوم والليمون.</p>
+                            <img src="images/fish.jpg" class="meal-img" width="200" alt="سمك">
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td><button onclick="toggleDetails('d2')">عرض</button></td>
+                    <td>150000</td>
+                    <td>مشاوي مشكلة</td>
+                    <td>GR-002</td>
+                </tr>
+                <tr id="d2" style="display: none;">
+                    <td colspan="5">
+                        <div class="details">
+                            <p><b>التفاصيل:</b> كيلو مشاوي متنوعة (كباب، شيش طاووق، لحم شقف) مع الخضروات المشوية.</p>
+                            <img src="images/grill.jpg" class="meal-img" width="200" alt="مشاوي">
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td><button onclick="toggleDetails('d3')">عرض</button></td>
+                    <td>45000</td>
+                    <td>صحن مقبلات مشكل</td>
+                    <td>AP-003</td>
+                </tr>
+                <tr id="d3" style="display: none;">
+                    <td colspan="5">
+                        <div class="details">
+                            <p><b>التفاصيل:</b> تشكيلة من الحمص والمتبل والبابا غنوج مع زيت الزيتون السوري.</p>
+                            <img src="images/appetizers.jpg" class="meal-img" width="200" alt="مقبلات">
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td><button onclick="toggleDetails('d4')">عرض</button></td>
+                    <td>75000</td>
+                    <td>وجبة بروستد مقرمش</td>
+                    <td>BR-004</td>
+                </tr>
+                <tr id="d4" style="display: none;">
+                    <td colspan="5">
+                        <div class="details">
+                            <p><b>التفاصيل:</b> نصف فروج بروستد مع البطاطا المقلية وكريم الثوم المميز.</p>
+                            <img src="images/broasted.jpg" class="meal-img" width="200" alt="بروستد">
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="Form.html" class="btn-next"
+                style="text-decoration: none; display: inline-block; background-color: #27ae60; color: white; padding: 12px 30px; border-radius: 5px; font-weight: bold;">
+                متابعة لإرسال الطلب
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 مطعم لؤلؤة حمص - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+
+</html>
